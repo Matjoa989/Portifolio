@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+    color: #f6f6f6;
+}
+
+h1{
+    color: #ffffff;
+    font-family: 'Krona One', sans-serif;
+    font-size: 100px;
+    margin: 20px 20px;
+    text-shadow: 0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #0695fd,
+    0 0 40px #0695fd,
+    0 0 80px #0695fd,
+    0 0 90px #0695fd;
+}
+
+p{
+    font-family:'Montserrat', sans-serif;
+    font-size: 25px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    margin: 50px 50px;
+    justify-content: space-between;
+}
+
+.apresentacao{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+img{
+    height: 300px;
+    border-radius: 20px;
+}
+
+.botoes{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20px;
+}
+
+.btn{
+    display:flex;
+align-items:center;
+background-color: white;
+gap:10px;
+text-decoration:none;
+color:black;
+padding:20px 40px;
+border-radius:10px;
+font-size: 24px;
+transition:0.3s;
+}
+
+.btn:hover{
+    text-decoration: underline;
+    font-size: 26px;
+}
+
